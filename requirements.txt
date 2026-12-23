@@ -1,0 +1,7 @@
+numpy>=2.0,<3
+scipy>=1.15,<2
+clarabel>=0.9
+matplotlib>=3.8
+trimesh>=4.0
+rtree>=1.0
+pytest>=8.0
