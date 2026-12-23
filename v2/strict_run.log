@@ -1,0 +1,49 @@
+{
+  "source": "synthetic sphere",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "assumptions": {
+    "target_N": 1,
+    "cap_N": 5,
+    "span_mm": 15.0,
+    "mass_g": 20,
+    "offset_mm": 2.5,
+    "mu_min": 0.55,
+    "mu_p": 0.3,
+    "side": "+x through origin",
+    "full": true
+  },
+  "candidate_points": 40,
+  "eligible_pairs": 320,
+  "nominal_feasible": 0,
+  "nominal_status_counts": {
+    "feasible": 0,
+    "infeasible": 320,
+    "unresolved": 0,
+    "solver_error": 0
+  },
+  "scenarios_per_pair": 104,
+  "case_count": 0,
+  "robust_pairs": 0,
+  "case_status_counts": {
+    "feasible": 0,
+    "infeasible": 0,
+    "unresolved": 0,
+    "solver_error": 0
+  },
+  "top": [],
+  "passive_trials": 0,
+  "passive_passes": 0,
+  "analytical_checks": 102,
+  "monte_carlo_success": 8654,
+  "frame_clearance_examples": [
+    {
+      "minimum_gap_m": 0.001999999999999999,
+      "clear": true
+    },
+    {
+      "minimum_gap_m": -0.003,
+      "clear": false
+    }
+  ]
+}

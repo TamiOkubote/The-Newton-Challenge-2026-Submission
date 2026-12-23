@@ -1,0 +1,16 @@
+test_calibration (test_uniforce.Mechanics.test_calibration) ... ok
+test_directions (test_uniforce.Mechanics.test_directions) ... ok
+test_gravity_torque (test_uniforce.Mechanics.test_gravity_torque) ... ok
+test_mesh_clearance (test_uniforce.Mechanics.test_mesh_clearance) ... ok
+test_no_go (test_uniforce.Mechanics.test_no_go) ... ok
+test_obj (test_uniforce.Mechanics.test_obj) ... ok
+test_passive_zero_load (test_uniforce.Mechanics.test_passive_zero_load) ... ok
+test_side (test_uniforce.Mechanics.test_side) ... ok
+test_span (test_uniforce.Mechanics.test_span) ... ok
+test_sphere_collision (test_uniforce.Mechanics.test_sphere_collision) ... ok
+test_undercut (test_uniforce.Mechanics.test_undercut) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.026s
+
+OK

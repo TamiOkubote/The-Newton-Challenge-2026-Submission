@@ -1,0 +1,95 @@
+{
+  "source": "synthetic sphere",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "assumptions": {
+    "target_N": 1,
+    "cap_N": 5,
+    "span_mm": 24,
+    "mass_g": 20,
+    "offset_mm": 2.5,
+    "mu_min": 0.55,
+    "mu_p": 0.3,
+    "side": "+x through origin",
+    "full": true
+  },
+  "candidate_points": 40,
+  "eligible_pairs": 732,
+  "nominal_feasible": 44,
+  "nominal_status_counts": {
+    "feasible": 44,
+    "infeasible": 688,
+    "unresolved": 0,
+    "solver_error": 0
+  },
+  "scenarios_per_pair": 104,
+  "case_count": 4576,
+  "robust_pairs": 32,
+  "case_status_counts": {
+    "feasible": 3940,
+    "infeasible": 628,
+    "unresolved": 8,
+    "solver_error": 0
+  },
+  "top": [
+    {
+      "pair": "75:1|75:5",
+      "passes": 104,
+      "scenarios": 104,
+      "robust": true,
+      "min_load_factor": 1.083149271786931,
+      "worst_peak_N": 2.2320497882411976,
+      "nominal_N": 3.1178246124136755
+    },
+    {
+      "pair": "75:2|75:6",
+      "passes": 104,
+      "scenarios": 104,
+      "robust": true,
+      "min_load_factor": 1.083149271786931,
+      "worst_peak_N": 2.2320497882411976,
+      "nominal_N": 3.1178246124136755
+    },
+    {
+      "pair": "75:0|75:4",
+      "passes": 104,
+      "scenarios": 104,
+      "robust": true,
+      "min_load_factor": 1.083149271786931,
+      "worst_peak_N": 2.2320497882411976,
+      "nominal_N": 3.117824612413676
+    },
+    {
+      "pair": "75:3|75:7",
+      "passes": 104,
+      "scenarios": 104,
+      "robust": true,
+      "min_load_factor": 1.083149271786732,
+      "worst_peak_N": 2.2320497882411976,
+      "nominal_N": 3.117824612413676
+    },
+    {
+      "pair": "70:3|75:7",
+      "passes": 104,
+      "scenarios": 104,
+      "robust": true,
+      "min_load_factor": 1.0689982060145764,
+      "worst_peak_N": 2.7556793952395195,
+      "nominal_N": 3.6715424573648754
+    }
+  ],
+  "passive_trials": 624,
+  "passive_passes": 192,
+  "analytical_checks": 102,
+  "monte_carlo_success": 8654,
+  "frame_clearance_examples": [
+    {
+      "minimum_gap_m": 0.001999999999999999,
+      "clear": true
+    },
+    {
+      "minimum_gap_m": -0.003,
+      "clear": false
+    }
+  ]
+}
