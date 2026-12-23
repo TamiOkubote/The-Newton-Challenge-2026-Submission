@@ -72,12 +72,14 @@ Friction at P sets this limit. Reducing it from 0.3 to 0.25 leaves no pair able 
 
 Each support was moved 1 mm along the surface in four directions, one support at a time. This was combined with support friction of 0.5 to 0.6, friction at P of 0.25 or 0.3, and offsets of 2.5 or 3.5 mm, giving 108 scenarios per pair.
 
-| Force at P | Pairs passing all 108 at 20 g | Sideways error tolerated by the best pair |
-|---|---|---|
-| 1 N | 0 | 0.86 mm |
-| 1.25 N | 0 | 1.73 mm |
-| 1.5 N | 4 | 2.32 mm |
-| 2 N | 0 | 3.08 mm |
+| Force at P | Pairs whose forces balance in all 108 at 20 g | Of these, always within 15 mm reach | Sideways error tolerated by the best pair |
+|---|---|---|---|
+| 1 N | 0 | 0 | 0.86 mm |
+| 1.25 N | 0 | 0 | 1.73 mm |
+| 1.5 N | 4 | 0 | 2.32 mm |
+| 2 N | 0 | 0 | 3.08 mm |
+
+At 1.5 N, the four pairs that balance have supports up to 15.4 mm from P after an outward shift, so none meets the 15 mm rule throughout. The failure of all 44 pairs at 1 N does not depend on this: each also fails with a shift that stays within reach.
 
 The tolerance column uses nominal friction and a 2.5 mm offset. At 2 N, every pair fails at least one low-friction scenario because the supports reach their 5 N cap.
 

@@ -537,24 +537,28 @@
     {
       "target_N": 1.0,
       "pairs_passing_108": 0,
+      "pairs_passing_108_within_reach": 0,
       "mass_g_all_108": 14.148170964601347,
       "slide_tolerance_mm": 0.8583984375
     },
     {
       "target_N": 1.25,
       "pairs_passing_108": 0,
+      "pairs_passing_108_within_reach": 0,
       "mass_g_all_108": 17.68521370666899,
       "slide_tolerance_mm": 1.734375
     },
     {
       "target_N": 1.5,
       "pairs_passing_108": 4,
+      "pairs_passing_108_within_reach": 0,
       "mass_g_all_108": 21.22225644889773,
       "slide_tolerance_mm": 2.3173828125
     },
     {
       "target_N": 2.0,
       "pairs_passing_108": 0,
+      "pairs_passing_108_within_reach": 0,
       "mass_g_all_108": null,
       "slide_tolerance_mm": 3.076171875
     }
@@ -601,14 +605,14 @@
       "mu_support": 0.0,
       "mu_p": 0.3,
       "shift_A_mm": "0/0/0",
-      "mass_g_lower": null,
+      "mass_g_lower": 0.0,
       "mass_g_upper": 0.0
     },
     {
       "mu_support": 0.0,
       "mu_p": 0.3,
       "shift_A_mm": "0/1/0",
-      "mass_g_lower": null,
+      "mass_g_lower": 0.0,
       "mass_g_upper": 0.0
     },
     {
@@ -629,28 +633,28 @@
       "mu_support": 0.0,
       "mu_p": 0.3,
       "shift_A_mm": "1/0/0",
-      "mass_g_lower": null,
+      "mass_g_lower": 0.0,
       "mass_g_upper": 0.0
     },
     {
       "mu_support": 0.0,
       "mu_p": 0.3,
       "shift_A_mm": "-1/0/0",
-      "mass_g_lower": null,
+      "mass_g_lower": 0.0,
       "mass_g_upper": 0.0
     },
     {
       "mu_support": 0.0,
       "mu_p": 0.25,
       "shift_A_mm": "0/0/0",
-      "mass_g_lower": null,
+      "mass_g_lower": 0.0,
       "mass_g_upper": 0.0
     },
     {
       "mu_support": 0.0,
       "mu_p": 0.25,
       "shift_A_mm": "0/1/0",
-      "mass_g_lower": null,
+      "mass_g_lower": 0.0,
       "mass_g_upper": 0.0
     },
     {
@@ -671,14 +675,14 @@
       "mu_support": 0.0,
       "mu_p": 0.25,
       "shift_A_mm": "1/0/0",
-      "mass_g_lower": null,
+      "mass_g_lower": 0.0,
       "mass_g_upper": 0.0
     },
     {
       "mu_support": 0.0,
       "mu_p": 0.25,
       "shift_A_mm": "-1/0/0",
-      "mass_g_lower": null,
+      "mass_g_lower": 0.0,
       "mass_g_upper": 0.0
     },
     {

@@ -147,6 +147,7 @@ def joint_job(target, pair):
                             "mu_p": mu_p,
                             "offset_mm": offset,
                             "placement": place,
+                            "within_reach": check_fit(a, b)["rejection"] is None,
                             "status": status,
                             "reserve_lower_N": lower,
                             "reserve_upper_N": upper,
@@ -500,6 +501,9 @@ def main():
                 {
                     "target_N": target,
                     "pairs_passing_108": sum(all(r["status"] == "pass" for r in q) for q in res),
+                    "pairs_passing_108_within_reach": sum(
+                        all(r["status"] == "pass" and r["within_reach"] for r in q) for q in res
+                    ),
                     "mass_g_all_108": max(
                         (min(r["reserve_lower_N"] for r in q) + WEIGHT) / G * 1e3 for q in res
                     ),
