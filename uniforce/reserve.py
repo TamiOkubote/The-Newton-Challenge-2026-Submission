@@ -12,7 +12,7 @@ from dataclasses import dataclass
 import numpy as np
 from scipy.spatial import ConvexHull
 
-from .contact import Model, PolygonProblem
+from .contact import Model, PolygonProblem, Status
 from .loads import axial, directions, offset_map
 
 
@@ -47,6 +47,8 @@ def _ball(problem, load_map, tol, max_iter):
     lower = -np.inf
     for _ in range(max_iter):
         if upper <= tol:
+            if problem.solve().status is Status.FEASIBLE:
+                lower, upper = max(lower, 0.0), max(upper, 0.0)
             return Ball(min(lower, upper), upper, weakest)
         eq = ConvexHull(np.array(pts), qhull_options="QJ Pp").equations
         k = np.argmax(eq[:, 3])

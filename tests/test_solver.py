@@ -139,3 +139,10 @@ def test_saved_case_replays(tmp_path):
     write_csv(path, [case])
     again = replay(read_csv(path)[0])
     assert again["status"] == case["status"] and again["edges"] == case["edges"]
+
+
+def test_zero_capacity_is_certified_only_when_unloaded_device_balances():
+    frictionless = Model(mu_support=0)
+    ball = load_ball(undercut(), 2.5, frictionless)
+    assert ball.lower == 0 and ball.upper == pytest.approx(0, abs=1e-5)
+    assert load_ball(undercut((0, 0, 1)), 2.5, frictionless).lower == -np.inf
